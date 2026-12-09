@@ -15,8 +15,8 @@
     "lint:workflows": "actionlint && zizmor --offline --no-progress .github/"
   },
   "devDependencies": {
-    "@fontsource-variable/fredoka": "5.3.0",
-    "@fontsource/bangers": "5.3.0",
+    "@fontsource-variable/fredoka": "5.3.1",
+    "@fontsource/bangers": "5.3.1",
     "@marp-team/marp-cli": "4.5.1"
   },
   "overrides": {
