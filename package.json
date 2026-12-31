@@ -20,7 +20,7 @@
     "@marp-team/marp-cli": "4.5.1"
   },
   "overrides": {
-    "katex": "0.19.3",
+    "katex": "0.19.4",
     "@xmldom/xmldom": "0.9.12",
     "basic-ftp": "6.2.8"
   }
